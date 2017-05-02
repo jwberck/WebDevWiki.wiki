@@ -23,7 +23,7 @@ The TCP allows data to be transported across a network, but it doesn’t know ho
 The HTTP has no effective way of updating a client without that client explicitly requesting the update. A web socket provides bi-directional communication between a server and a client to make this possible. It’s based on the TCP and can support any protocol that would traditionally rely on a standard TCP connection. In order to initiate a web socket connection, an http request is sent to the server as an upgrade request. Then, the connection is maintained to allow for communication from either party.  (“Web Sockets”, 2017)
 
 WebSocket and HTTP Difference (Waghmare, 2015)
-![HTTP vs WebSocket[(https://github.com/jwberck/WebDevWiki/blob/master/wikiResources/http_socket.png)
+![HTTP vs WebSocket](https://github.com/jwberck/WebDevWiki/blob/master/wikiResources/http_socket.png)
 
 
 
@@ -33,3 +33,4 @@ Historically, most web applications are static, meaning that they don’t use Ja
 
 Dynamic single page web applications rely on JavaScript to manipulate the HTML and CSS. The benefit of this strategy is that the HTML, CSS, and JavaScript files are only requested in full once instead of being requested every time a hyperlink is clicked. This substantially decreases the overhead per HTTP request to the server, but slightly raises the overhead on the client. 
 
+
