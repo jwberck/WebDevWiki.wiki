@@ -23,6 +23,7 @@ The TCP allows data to be transported across a network, but it doesn’t know ho
 The HTTP has no effective way of updating a client without that client explicitly requesting the update. A web socket provides bi-directional communication between a server and a client to make this possible. It’s based on the TCP and can support any protocol that would traditionally rely on a standard TCP connection. In order to initiate a web socket connection, an http request is sent to the server as an upgrade request. Then, the connection is maintained to allow for communication from either party.  (“Web Sockets”, 2017)
 
 WebSocket and HTTP Difference (Waghmare, 2015)
+![HTTP vs WebSocket[(https://github.com/jwberck/WebDevWiki/blob/master/wikiResources/http_socket.png)
 
 
 
