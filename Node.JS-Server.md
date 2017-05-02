@@ -10,6 +10,7 @@ Node.js doesn’t need these because it uses a single-threaded callback system. 
 
 
 Node.JS Event Loop (Pillai, 2016)
+![Node.JS Event Loop](https://github.com/jwberck/WebDevWiki/blob/master/wikiResources/eventLoop.jpg)
 
 
 ## Middleware
