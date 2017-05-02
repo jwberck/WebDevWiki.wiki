@@ -1,5 +1,3 @@
-## Definition
-
 Authentication is the process of verifying the identity of an entity. In web applications authentication is commonly carried out by submitting a user name and password. Additional information that only the user would know is sometimes required. (“Authentication Cheat”, 2017)
 
 ## Cookie Based
