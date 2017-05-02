@@ -1,5 +1,3 @@
-## Definition
-
 MEAN is an acronym that refers to a software stack consisting of MongoDB, Express.js, Angular.js, and Node.js. Usually, software stacks require writing software in a variety of different languages to work properly. However, every component of the MEAN stack is directly focused on JavaScript. This focus allows the MEAN stack to have a wide appeal.
 
 ## MongoDB
