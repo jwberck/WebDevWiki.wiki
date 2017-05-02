@@ -1,4 +1,4 @@
-# **Client Server Model**
+## Client Server Model
 
 A web application is a software application that a user runs on a browser. Web applications are composed of the client and the server. The client is the code in the browser, mainly responsible for presenting the application. The server is a computer located elsewhere that stores information and business logic. 
 Interacting with a webpage
@@ -8,7 +8,7 @@ When a user goes to a web address, it makes a request to the server. The server 
 Client Server Model (Vignoni, 2011)
 ![Client Server Model](https://github.com/jwberck/WebDevWiki/blob/master/wikiResources/Client-server-model.png)
 
-# **Communication**
+## Communication
 
 **Transmission Control Protocol (TCP)**
 
@@ -27,7 +27,7 @@ WebSocket and HTTP Difference (Waghmare, 2015)
 
 
 
-# **Static VS Dynamic**
+## Static VS Dynamic
 
 Historically, most web applications are static, meaning that they don’t use JavaScript to manipulate the HTML or CSS. Instead, static sites rely on hyperlinks to navigate through the application. These hyperlinks can reference external or internal web addresses, but a HTTP request will need to be issued to a server to receive a new web page.
 
