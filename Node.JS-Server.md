@@ -1,6 +1,4 @@
-## Classic Server Architecture
-
-A server needs to be able to respond to requests from the client quickly. However, since there is only one thread, a bottleneck can occur. A thread is a series of commands that exist as one unit of work that can be managed. A request can be made by the client, such as an image upload, that takes a large amount of time. This thread freezes the server, preventing it from handling any other requests. 
+A server is a device that provides services to clients across a network. A server needs to be able to respond to requests from the client quickly. However, since there is only one thread, a bottleneck can occur. A thread is a series of commands that exist as one unit of work that can be managed. A request can be made by the client, such as an image upload, that takes a large amount of time. This thread freezes the server, preventing it from handling any other requests. 
 
 ## Node.JS Architecture
 
