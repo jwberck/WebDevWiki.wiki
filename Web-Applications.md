@@ -1,5 +1,3 @@
-## Client Server Model
-
 A web application is a software application that a user runs on a browser. Web applications are composed of the client and the server. The client is the code in the browser, mainly responsible for presenting the application. The server is a computer located elsewhere that stores information and business logic. 
 Interacting with a webpage
 
