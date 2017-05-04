@@ -1,12 +1,12 @@
 A web application is a software application that a user runs on a [browser](https://github.com/jwberck/WebDevWiki/wiki/Browser). Web applications are composed of the client and the [server](https://github.com/jwberck/WebDevWiki/wiki/Node.JS-Server) as shown in "Client Server Model". The client is the code in the browser, mainly responsible for presenting the application. The server is a computer located elsewhere that stores information and business logic. 
 
+Client Server Model (Vignoni, 2011)
+![Client Server Model](https://github.com/jwberck/WebDevWiki/blob/master/wikiResources/Client-server-model.png)
+
 **Interacting with a webpage**
 
 When a user goes to a web address, it makes a request to the server. The server sends the user’s browser (the client) the information needed to set up the requested page. This consists of three things: Hypertext Markup Language (HTML), Cascading Style Sheets (CSS), and JavaScript. HTML is responsible for the structure of the webpage while CSS is responsible for the style of the webpage. JavaScript allows for dynamic manipulation of the HTML and CSS on the webpages as well as communication with the server.
 	
-Client Server Model (Vignoni, 2011)
-![Client Server Model](https://github.com/jwberck/WebDevWiki/blob/master/wikiResources/Client-server-model.png)
-
 ## Communication
 
 **Transmission Control Protocol (TCP)**
