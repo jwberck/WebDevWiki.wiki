@@ -22,7 +22,7 @@ Cookie Based Authentication (Sevilleja, 2015)
 
 ## JSON Web Token (JWT)
 
-In JSON Web Token (JWT) systems, the server doesn’t keep a record of who is logged in or what tokens have been issued. The tokens are self-contained, meaning that they carry all necessary information inside of themselves in the form of standardized JavaScript Object Notation (JSON) data. 
+In JSON Web Token (JWT) systems, the server doesn’t keep a record of who is logged in or what tokens have been issued. The tokens are self-contained, meaning that they carry all necessary information inside of themselves in the form of standardized JSON data. 
 
 When a user first logs in with their credentials, the server will create a JWT and return it to the user as shown in "JWT Based Authentication". Then, the user stores this token locally or as a cookie and uses it to access protected routes. The user state is never saved on the server, instead the server designates specific [routes](https://github.com/jwberck/WebDevWiki/wiki/Node.js-Server) as protected and checks for a valid JWT sent by the user. All of the information the server needs to check is contained within the JWT, meaning less communication is needed with the database. JWT Authentication also means that it is possible to create [RESTful](https://github.com/jwberck/WebDevWiki/wiki/Representational-State-Transfer-(REST)) API’s with built-in expiration functionality. (Otemuyiwa, 2016)
 
