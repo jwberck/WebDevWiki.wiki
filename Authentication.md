@@ -31,7 +31,7 @@ JWT Based Authentication (Sevilleja, 2015)
 
 ## Hypertext Transfer Protocol Secure (HTTPS)
 
-Sensitive information requires a more secure method of communicating over HTTP. Hypertext Transfer Protocol Secure (HTTPS), is how most sensitive information is transferred across the web. HTTPS uses a trusted third party called a Certificate Authority (CA) to verify the identity of two communicators, and issue them certificates tied to their identity. This is similar to how governments issue ID cards to citizens. They represent a trusted third party that can verify and issue the ID of any citizen.
+Sensitive information such as credit card information requires a more secure method of communicating over HTTP. Hypertext Transfer Protocol Secure (HTTPS), is how most sensitive information is transferred across the web. HTTPS uses a trusted third party called a Certificate Authority (CA) to verify the identity of two communicators, and issue them certificates tied to their identity. This is similar to how governments issue ID cards to citizens. They represent a trusted third party that can verify and issue the ID of any citizen.
 
 General Process:
  CAs issue encrypted certificates that contain identities (including domain name) to servers and clients.  A client visits the server using HTTPS and downloads a copy of that certificate. The client contacts the CA to ask them to verify that the certificate is real. If it is, the CA will respond saying so. Then the client sends the server its own certificate, which the server checks against the CA. If the certificate is verified, then RSA encryption is used to create a secure connection between the server and client. 
