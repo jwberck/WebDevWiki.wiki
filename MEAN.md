@@ -1,8 +1,8 @@
-MEAN is an acronym that refers to a software stack consisting of MongoDB, Express.js, Angular.js, and Node.js. Usually, software stacks require writing software in a variety of different languages to work properly. However, every component of the MEAN stack is directly focused on JavaScript. This focus allows the MEAN stack to have a wide appeal.
+MEAN is an acronym that refers to a software stack consisting of MongoDB, Express.js, Angular.js, and Node.js. Usually, software stacks require writing software in a variety of different languages to work properly. However, every component of the MEAN stack is directly focused on JavaScript. This focus allows the MEAN stack to have a wide appeal for developing [web applications](https://github.com/jwberck/WebDevWiki/wiki/Web-Applications).
 
 ## MongoDB
 
-MongoDB is a document based NoSQL database released in 2009. Instead of utilizing classic SQL database schemes, it opts for a JSON document based model. MongoDB integrates easily with Node.js and can be queried using JavaScript, making it a popular choice.
+MongoDB is a document based [NoSQL database](https://github.com/jwberck/WebDevWiki/wiki/node.js-server) released in 2009. Instead of utilizing classic [SQL database](https://github.com/jwberck/WebDevWiki/wiki/node.js-server) schemes, it opts for a JSON document based model. MongoDB integrates easily with Node.js and can be queried using JavaScript, making it a popular choice.
 
 ## Express.js
 
