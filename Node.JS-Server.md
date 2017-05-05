@@ -17,7 +17,7 @@ Middleware functions are executed in between a request and its handler or betwee
 
 **Routing**
 
-Middleware is often used for routing. For servers, routing refers to the system of selecting paths for incoming HTTP requests and binding them to specific server actions. 
+Middleware is often used for routing. For servers, routing refers to the system of selecting paths for incoming [HTTP](https://github.com/jwberck/WebDevWiki/wiki/Web-Applications) requests and binding them to specific server actions. 
 
 An example of a common routing technique is the initial call to a server. In this call, the client sends a request to the server with the initial domain path. By anticipating this call with a route, the server responds to the request with the HTML, CSS, and JavaScript that represents the website.
 
