@@ -6,12 +6,12 @@ MongoDB is a document based [NoSQL database](https://github.com/jwberck/WebDevWi
 
 ## Express.js
 
-Express.js is a web application framework for Node.js. Express.js was created to be a minimal framework with extensibility via plugins. It has become the standard for the vast majority of Node.js web applications though its ease of use and lightweight nature.
+Express.js is a web application framework for [Node.js](https://github.com/jwberck/WebDevWiki/wiki/Node.JS-Server). Express.js was created to be a minimal framework with extensibility via plugins. It has become the standard for the vast majority of Node.js web applications though its ease of use and lightweight nature.
 
 ## Angular.js
 
-Angular.js is a frontend JavaScript framework created by Google. Angualr.js was built to assist the development of complex single page applications. Angular.js separates the client from the server, and DOM manipulation from application logic in order to manage their complexity. 
+Angular.js is a frontend JavaScript framework created by Google. Angualr.js was built to assist the development of complex single page applications. Angular.js separates the client from the server, and [DOM](https://github.com/jwberck/WebDevWiki/wiki/Browser) manipulation from application logic in order to manage their complexity. 
 
 ## Node.js
 
-Node.js is an asynchronous web server that is scripted in JavaScript. Node.js is the core of the MEAN stack that all of the other parts connect through. Node handles the HTTP requests made by Angular.js on the client side, interprets it with the help of Express.js, and manipulates data in the MongoDB database.
+Node.js is an asynchronous web server that is scripted in JavaScript. Node.js is the core of the MEAN stack that all of the other parts connect through. Node handles the [HTTP](https://github.com/jwberck/WebDevWiki/wiki/Web-Applications) requests made by Angular.js on the client side, interprets it with the help of Express.js, and manipulates data in the MongoDB database.
