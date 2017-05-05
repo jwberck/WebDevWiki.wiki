@@ -11,7 +11,7 @@ When a user goes to a web address, it makes a request to the server. The server 
 
 **Transmission Control Protocol (TCP)**
 
-The TCP is the dominant protocol for transporting data across a network. It is what allows the information going out of your computer to find its way to the intended recipient reliably. The World Wide Web relies on the TCP for all data transportation. 
+The TCP is the dominant protocol for transporting data across a network. It is what allows the information going out of your computer to find its way to the intended recipient reliably. The World Wide Web relies on the TCP for all data transportation. On top of the TCP layer are the HyperText Transfer Protocol (HTTP) and Websockets. These are two distinct, but closely related ways communicating over TCP as shown in "HTTP vs WebSocket".
 
 **Hypertext Transfer Protocol (HTTP)**
 
